@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500;600&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(135deg, #ffe7f2 0%, #ffdced 25%, #fff0f9 55%, #fdf3ff 100%);
+  color: #4d2f4a;
+}
+
+body::before {
+  content: 'Yaya, você não está sozinha. Pode contar comigo';
+  position: fixed;
+  left: 50%;
+  top: 1.5rem;
+  transform: translateX(-50%);
+  width: min(96vw, 44rem);
+  padding: 1.2rem 1.5rem;
+  border-radius: 2.2rem;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 24px 55px rgba(214, 140, 172, 0.18);
+  backdrop-filter: blur(14px);
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(1.25rem, 2.2vw, 2.2rem);
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #8f3c67;
+  z-index: 2;
+  animation: floatSoft 6s ease-in-out infinite;
+}
+
+canvas#alx {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  background: radial-gradient(circle at 50% 30%, rgba(255, 229, 238, 0.45), transparent 32%),
+              radial-gradient(circle at 20% 75%, rgba(255, 244, 250, 0.55), transparent 20%);
+  z-index: 1;
+}
+
+@keyframes floatSoft {
+  0%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-8px);
+  }
+}
+
+@keyframes shineGlow {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.95;
+  }
+  50% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
